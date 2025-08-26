@@ -1,3 +1,4 @@
 # fargoWiz
 
-npm install express multer
+RUN: npm install express multer
+RUN node server.js
