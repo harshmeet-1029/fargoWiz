@@ -1,0 +1,11 @@
+# For backend
+FROM node:20-alpine
+WORKDIR /app
+
+ENV NODE_ENV=production
+COPY package.json yarn.lock ./
+RUN yarn install --frozen-lockfile --production=true
+
+copy . .
+EXPOSE 5000
+CMD ["yarn", "start"]
